@@ -1,0 +1,36 @@
+{
+  "language": "python3",
+  "slug": "python-agent-skills-exercises",
+  "title": {
+    "us": "Agent Skills",
+    "es": "Skills para agentes"
+  },
+  "description": {
+    "us": "8 auto-graded exercises to write skills that a coding agent can use well: names, descriptions that activate, declared inputs, a review checklist and chains.",
+    "es": "8 ejercicios autocorregidos para escribir skills que un agente pueda usar bien: nombres, descripciones que se activan, entradas declaradas, una lista de revisión y cadenas."
+  },
+  "repository": "https://github.com/4GeeksAcademy/python-agent-skills-exercises",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/python-agent-skills-exercises/main/preview.png",
+  "difficulty": "INTERMEDIATE",
+  "duration": 3,
+  "projectType": "exercise",
+  "grading": "isolated",
+  "localhostOnly": false,
+  "gitpod": true,
+  "technologies": [
+    "python",
+    "ai-agents"
+  ],
+  "bugsLink": "https://github.com/4GeeksAcademy/python-agent-skills-exercises/issues/new",
+  "delivery": {
+    "instructions": "",
+    "formats": [
+      "url"
+    ],
+    "regex": ""
+  },
+  "editor": {
+    "agent": "vscode",
+    "version": "5.0"
+  }
+}
